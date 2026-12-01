@@ -1,16 +1,65 @@
-# React + Vite
+# Nexora — SaaS Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive marketing landing page for **Nexora**, a fictional SaaS product that brings product analytics, customer workflows, and revenue insights together in one platform.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive layout for desktop, tablet, and mobile screens
+- Modern hero section with calls to action
+- Product dashboard preview and analytics metrics
+- Features and product showcase sections
+- Testimonials and pricing plans
+- Interactive navigation, menus, and UI controls
+- Reusable React components and organized project structure
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- CSS
+- Oxlint
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/chethanann/nexora-landing-page.git
+   ```
+2. Open the project folder:
+   ```bash
+   cd nexora-landing-page
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+5. Open the local URL shown in the terminal (typically `http://localhost:5173`).
+
+## Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## Project Purpose
+
+This project was created as a frontend development task to practice building a polished landing page using React, responsive CSS, reusable components, and modern frontend tooling.
+
+
+## License
+
+This project is for learning and portfolio purposes.
